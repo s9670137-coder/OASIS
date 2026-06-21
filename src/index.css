@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Syne:wght@600;700;800&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #080c10;
+  color: white;
+}
+
+.card-surface {
+  background: rgba(15, 20, 25, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(14px);
+}
+.card-surface-hover:hover {
+  border-color: rgba(0, 229, 176, 0.3);
+  box-shadow: 0 0 38px rgba(0, 229, 176, 0.1);
+  transform: translateY(-2px);
+}
+.text-gradient-teal {
+  background: linear-gradient(90deg, #00e5b0, #7cffe4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.glow-teal {
+  box-shadow: 0 0 28px rgba(0, 229, 176, 0.2);
+}
+.shadow-teal {
+  box-shadow: 0 0 80px rgba(0, 229, 176, 0.14);
+}
