@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d27a"/>
+      <stop offset="0.5" stop-color="#c9992e"/>
+      <stop offset="1" stop-color="#9a6f16"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f5a3c"/>
+      <stop offset="1" stop-color="#06301f"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8edf0"/>
+      <stop offset="1" stop-color="#9aa6ad"/>
+    </linearGradient>
+  </defs>
+
+  <!-- الدرع -->
+  <path d="M300 30 L540 90 V300 C540 440 440 530 300 590 C160 530 60 440 60 300 V90 Z"
+        fill="url(#green)" stroke="url(#gold)" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M300 55 L515 109 V300 C515 425 427 507 300 563 C173 507 85 425 85 300 V109 Z"
+        fill="none" stroke="url(#gold)" stroke-width="3"/>
+
+  <!-- شمس خلف النخلة -->
+  <circle cx="300" cy="250" r="105" fill="none" stroke="url(#gold)" stroke-width="3" opacity=".6"/>
+  <g stroke="url(#gold)" stroke-width="3" opacity=".5">
+    <line x1="300" y1="125" x2="300" y2="105"/><line x1="388" y1="162" x2="402" y2="148"/>
+    <line x1="212" y1="162" x2="198" y2="148"/><line x1="425" y1="250" x2="445" y2="250"/>
+    <line x1="175" y1="250" x2="155" y2="250"/>
+  </g>
+
+  <!-- سيفان متقاطعان -->
+  <g>
+    <g transform="rotate(35 300 320)">
+      <path d="M292 120 L300 100 L308 120 V400 H292 Z" fill="url(#steel)"/>
+      <rect x="270" y="400" width="60" height="10" rx="5" fill="url(#gold)"/>
+      <rect x="294" y="410" width="12" height="38" fill="url(#gold)"/>
+      <circle cx="300" cy="454" r="9" fill="url(#gold)"/>
+    </g>
+    <g transform="rotate(-35 300 320)">
+      <path d="M292 120 L300 100 L308 120 V400 H292 Z" fill="url(#steel)"/>
+      <rect x="270" y="400" width="60" height="10" rx="5" fill="url(#gold)"/>
+      <rect x="294" y="410" width="12" height="38" fill="url(#gold)"/>
+      <circle cx="300" cy="454" r="9" fill="url(#gold)"/>
+    </g>
+  </g>
+
+  <!-- نخلة -->
+  <g fill="url(#gold)" stroke="#06301f" stroke-width="1.5">
+    <path d="M292 380 C294 330 296 290 296 250 L304 250 C304 290 306 330 308 380 Z"/>
+    <path d="M300 250 C270 215 235 215 215 235 C245 225 270 235 300 250 Z"/>
+    <path d="M300 250 C330 215 365 215 385 235 C355 225 330 235 300 250 Z"/>
+    <path d="M300 250 C275 195 240 180 215 190 C245 195 270 215 300 250 Z"/>
+    <path d="M300 250 C325 195 360 180 385 190 C355 195 330 215 300 250 Z"/>
+    <path d="M300 250 C290 200 292 170 300 150 C308 170 310 200 300 250 Z"/>
+  </g>
+
+  <!-- هلال صغير ونجمة -->
+  <circle cx="300" cy="320" r="14" fill="#06301f" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="300" cy="320" r="5" fill="url(#gold)"/>
+
+  <!-- شريط الاسم -->
+  <path d="M40 565 Q300 520 560 565 L560 635 Q300 590 40 635 Z"
+        fill="url(#green)" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+  <text x="300" y="598" text-anchor="middle" direction="rtl"
+        font-family="Amiri, 'Noto Naskh Arabic', 'Traditional Arabic', 'Scheherazade New', Arial, sans-serif"
+        font-size="64" font-weight="700" fill="url(#gold)">السليماني</text>
+
+  <text x="300" y="672" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="8"
+        fill="#9a6f16">AL-SULAIMANI</text>
+</svg>
